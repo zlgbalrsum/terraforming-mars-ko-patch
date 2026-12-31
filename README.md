@@ -1,23 +1,26 @@
 <p align="center"><img src="docs/readme/head.png" width="100%" alt="테라포밍 마스(Terraforming Mars) 스팀판 비공식 한국어 패치"></p>
 
 <p align="center"><b>Terraforming Mars 비공식 한국어 패치</b><br>
-Windows 10·11 64비트 · Steam 빌드 <code>23562526</code> · v1.0.1</p>
+Windows 10·11 64비트 · Steam 빌드 <code>23562526</code> · v1.0.2</p>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/terraforming-mars-ko-patch/releases/download/v1.0.1/terraforming-mars-ko-patch-v1.0.1.zip"><img src="docs/readme/download.png" alt="한국어 패치 ZIP 받기" width="288"></a><br>
-<a href="https://github.com/zlgbalrsum/terraforming-mars-ko-patch/releases/tag/v1.0.1">v1.0.1 배포 안내와 파일 목록</a> · <a href="https://store.steampowered.com/app/800270/Terraforming_Mars/?l=koreana">Steam에서 게임 보기</a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/terraforming-mars-ko-patch/releases/download/v1.0.2/terraforming-mars-ko-patch-v1.0.2.zip"><img src="docs/readme/download.png" alt="한국어 패치 ZIP 받기" width="288"></a><br>
+<a href="https://github.com/zlgbalrsum/terraforming-mars-ko-patch/releases/tag/v1.0.2">v1.0.2 배포 안내와 파일 목록</a> · <a href="https://store.steampowered.com/app/800270/Terraforming_Mars/?l=koreana">Steam에서 게임 보기</a></p>
 
 <p align="center"><img src="docs/readme/language.png" width="760" alt="게임에서 Options → Settings → Languages → SVENSKA 선택"></p>
 
 **게임의 언어 메뉴에서 SVENSKA를 선택하세요.** 패치를 적용하면 스웨덴어 자리에 한국어가 표시됩니다. 영어를 비롯한 나머지 다섯 언어는 그대로 사용할 수 있습니다.
 
-## <img src="docs/readme/notes.png" width="36" alt=""> v1.0.1 변경 사항
+## <img src="docs/readme/notes.png" width="36" alt=""> v1.0.2 변경 사항
 
-- 프로젝트 카드 59장의 이름과 띄어쓰기, 규칙 설명과 튜토리얼 등 문구 44곳을 다듬었습니다.
-- 기록 목록의 ‘토지 선점’ 설명과 ‘발명가 협회’·‘비즈니스 네트워크’의 카드 구입 행동 문구를 줄였습니다.
-- 이끼류 두 카드에서 제거하는 식물이 내 자원이라는 점을 명시했습니다. 왕복선의 추진 조건은 산소 농도 5% 이상입니다.
-- 제목과 본문의 굵기를 따로 조정했습니다. 게임 안 글자 조절을 켜면 ‘아스크라이우스 화산’과 작은 카드 149번·170번의 이름이 두 줄로 표시됩니다.
+- 작은 카드의 ‘또는’이 두 줄로 나뉘던 것을 한 줄로 맞췄습니다.
+- 글자를 크게 해도 ‘세대’와 숫자가 겹치지 않고, 카드 이름의 첫 글자가 점수에 가려지지 않습니다.
+- 영어로 남던 태양계 단계 기록, 튜토리얼 안내, 개척기지 버튼을 한국어로 표시합니다. 카드 가격 옆의 ‘3 각각’은 ‘3 씩’으로 바꿨습니다.
+- 다른 프로그램이 게임 설정 파일을 바꾼 경우에도 갱신과 복구가 안전하게 끝나도록 고쳤습니다.
+- 설치 프로그램의 스크롤바와 진행 표시, 메뉴와 알림을 창에 어울리는 모양으로 맞췄습니다.
 
-**v1.0.0에서 갱신하려면** 게임을 종료하고 새 ZIP을 게임 폴더 밖의 빈 폴더에 모두 푸세요. 새 **테라포밍 마스 한국어.exe**에서 **한국어 갱신 → 갱신 확인**을 누르세요. 먼저 원본으로 복구할 필요는 없습니다. 메뉴와 카드에 따로 저장한 값을 유지하려면 패치 프로그램에서 **글자 설정**을 다시 적용하지 마세요.
+고친 화면은 게임 자료의 칸 크기로 시험했습니다. 실제 플레이로 모든 카드와 해상도를 확인하지는 못했습니다.
+
+**v1.0.0이나 v1.0.1에서 갱신하려면** 게임을 종료하고 새 ZIP을 게임 폴더 밖의 빈 폴더에 모두 푸세요. 새 **테라포밍 마스 한국어.exe**에서 **한국어 갱신 → 갱신 확인**을 누르세요. 먼저 원본으로 복구할 필요는 없습니다. 메뉴와 카드에 따로 저장한 값을 유지하려면 패치 프로그램에서 **글자 설정**을 다시 적용하지 마세요.
 
 ## <img src="docs/readme/install.png" width="36" alt=""> 처음 설치하기
 
